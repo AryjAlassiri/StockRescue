@@ -2,8 +2,6 @@
 
 **An AI agent that helps multi-branch retailers decide what to transfer, order or discount every morning.**
 
-🔗 **LIVE APP:** https://stockrescue-hypersall.streamlit.app/
-
 ## The problem
 
 A retailer with several branches often orders a product from the supplier while another branch already has too much of it.
