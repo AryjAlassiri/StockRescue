@@ -78,7 +78,7 @@ GROQ_API_KEY = "your_key_here"
 
 Without a key, the app shows the template report.
 
-## StockRescue Team
+## StockRescue
 
 - [Layan Almashhour](https://github.com/LayanAlmashhourCodes)
 - [Aryj Alassiri](https://github.com/AryjAlassiri)
